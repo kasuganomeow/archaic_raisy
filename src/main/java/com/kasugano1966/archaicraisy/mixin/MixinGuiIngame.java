@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: LGPL-3.0-or-later */
-/* Copyright 2026 KasuganoMeow(Kasugano1966) */
+/* Copyright 2026 KasuganoMeow */
 /*
  * This file is part of Archaic Raisy.
  * Archaic Raisy is free software: you can redistribute it and/or modify it under
